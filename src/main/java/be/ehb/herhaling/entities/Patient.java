@@ -1,7 +1,5 @@
 package be.ehb.herhaling.entities;
 
-import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
-
 import javax.persistence.Entity;
 import javax.persistence.Id;
 import javax.persistence.OneToMany;
@@ -13,7 +11,7 @@ import java.util.List;
 public class Patient {
 
     @Id
-    private long rnr;
+    private long Id;
     private String firstName;
     private String lastName;
     private LocalDate dateOfBirth;
@@ -23,19 +21,19 @@ public class Patient {
     public Patient() {
     }
 
-    public Patient(long rnr, String firstName, String lastName, LocalDate dateOfBirth) {
-        this.rnr = rnr;
+    public Patient(long Id, String firstName, String lastName, LocalDate dateOfBirth) {
+        this.Id = Id;
         this.firstName = firstName;
         this.lastName = lastName;
         this.dateOfBirth = dateOfBirth;
     }
 
-    public long getRnr() {
-        return rnr;
+    public long getId() {
+        return Id;
     }
 
-    public void setRnr(long rnr) {
-        this.rnr = rnr;
+    public void setId(long rnr) {
+        this.Id = rnr;
     }
 
     public String getFirstName() {
